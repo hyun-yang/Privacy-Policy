@@ -1,46 +1,135 @@
-Privacy Policy  
-----------------
+# Privacy Policy for 스토리 키즈 (StoryKids)
 
-### Introduction  
-Our privacy policy will help you understand what information we collect at *[Company/AppName]*, how *[Company/AppName]* uses it, and what choices you have.
-*[Company/AppName]* built the *[AppName]* app as a free app. This SERVICE is provided by *[Company/AppName]* at no cost and is intended for use as is.
-If you choose to use our Service, then you agree to the collection and use of information in  relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.  
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise  defined in this Privacy Policy.
+**App name:** 스토리 키즈 (StoryKids)
 
-### Information Collection and Use  
-For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.  
-The app does use third party services that may collect information used to identify you. 
+**Package name:** com.iamyhs.storykids
 
-### Cookies  
-Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices’s internal memory.  
+**Developer / Legal entity:** Sansa Soft
 
-This Services does not uses these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collection information and to improve their services. You have the option  to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.  
+**Contact email:** iamyhs@gmail.com
 
-### Location Information  
-Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.  
+**Effective date:** 2026-08-09
 
-### Device Information  
-We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.  
+**Last updated:** 2026-08-09
 
-### Service Providers  
-We may employ third-party companies and individuals due to the following reasons:  
-* To facilitate our Service;
-* To provide the Service on our behalf;
-* To perform Service-related services; or
-* To assist us in analyzing how our Service is used.  
+---
 
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.  
+## Introduction
 
-### Security  
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over  the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.  
+Sansa Soft ("we", "us", "our") built the 스토리 키즈 (StoryKids) app (`com.iamyhs.storykids`),
+distributed on Google Play by Sansa Soft. This Privacy Policy explains what
+information the app collects, how it is used, and what choices you have.
 
-### Children’s Privacy  
-This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you  are  a  parent  or  guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.  
+StoryKids is intended for children and families. We are committed to protecting
+children's privacy and comply with the Google Play Families Policy and the
+Children's Online Privacy Protection Act (COPPA).
 
-### Changes to This Privacy Policy  
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.  
+By using StoryKids, you agree to the practices described in this policy.
 
-### Contact Us  
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.  
-Contact Information:  
-Email: iamyhg@gmail.com
+## Information We Collect
+
+<!-- IMPORTANT: Edit this section so it matches EXACTLY what your app actually does
+     and what you declared in the Play Console "Data safety" form. Delete any line
+     that does not apply. -->
+
+### Information you provide
+
+- **Story prompts / inputs.** Text, keywords, or selections you enter to generate a
+  story. These are sent to our AI service provider to produce story content and are
+  not used to identify you.
+
+### Information collected automatically
+
+- **Device and technical information.** Device model, operating system version, app
+  version, and language settings, used to operate the app, diagnose crashes, and
+  improve stability.
+- **Crash and diagnostic logs.** Anonymous error reports used solely to fix defects.
+
+### Information we do NOT collect
+
+We do not collect a user's name, email address, gender, phone number, precise
+location, photos, contacts, or any other personally identifiable information. We do
+not require an account to use StoryKids. We do not knowingly collect personal
+information from children.
+
+## How We Use Information
+
+We use the information described above only to:
+
+- provide, operate, and maintain the app's core features;
+- generate story content in response to your inputs;
+- diagnose crashes and improve performance and stability.
+
+We do not sell, rent, or trade any information. We do not use information for
+behavioral advertising, and we do not build user profiles.
+
+## Children's Privacy
+
+StoryKids is designed for children. We do not knowingly collect, use, or disclose
+personal information from children in a manner that would require verifiable
+parental consent under COPPA.
+
+The app does not include behaviorally targeted advertising, social features, or
+user-to-user communication. If you are a parent or guardian and believe your child
+has provided us with personal information, please contact us at iamyhs@gmail.com and
+we will delete it promptly.
+
+## Third-Party Services
+
+<!-- List ONLY the SDKs and APIs your app actually uses. Remove the rest. -->
+
+The app uses the following third-party services, which may process limited data
+under their own privacy policies:
+
+| Service | Purpose | Privacy Policy |
+| --- | --- | --- |
+| Google Play Services | App distribution and core platform functionality | https://policies.google.com/privacy |
+
+We do not integrate advertising SDKs or analytics SDKs that track users across apps
+or websites.
+
+## Data Sharing and Disclosure
+
+We do not share information with third parties except:
+
+- with the service providers listed above, strictly to operate the app;
+- when required by law, legal process, or a valid governmental request.
+
+## Data Retention and Deletion
+
+We do not maintain user accounts or a user database. Story content created in the app
+is stored locally on your device and is removed when you delete the story or
+uninstall the app.
+
+To request deletion of any data you believe we hold, email iamyhs@gmail.com. We will
+respond within 30 days.
+
+## Security
+
+We use commercially reasonable measures to protect any information processed by the
+app, including encrypted (HTTPS/TLS) transmission. However, no method of
+transmission over the internet or method of electronic storage is completely secure,
+and we cannot guarantee absolute security.
+
+## Your Rights
+
+Depending on your jurisdiction (including GDPR in the EEA/UK and the Australian
+Privacy Act), you may have the right to access, correct, or delete information about
+you, or to lodge a complaint with a supervisory authority. Contact us at
+iamyhs@gmail.com to exercise these rights.
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Changes are effective when
+posted on this page, and the "Last updated" date above will be revised. Please review
+this page periodically.
+
+## Contact Us
+
+If you have any questions about this Privacy Policy or the StoryKids app, contact:
+
+**Sansa Soft**
+
+Email: iamyhs@gmail.com
+
+App: 스토리 키즈 (StoryKids) — com.iamyhs.storykids
