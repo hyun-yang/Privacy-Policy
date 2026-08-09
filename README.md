@@ -28,15 +28,21 @@ By using StoryKids, you agree to the practices described in this policy.
 
 ## Information We Collect
 
-<!-- IMPORTANT: Edit this section so it matches EXACTLY what your app actually does
-     and what you declared in the Play Console "Data safety" form. Delete any line
-     that does not apply. -->
-
 ### Information you provide
 
 - **Story prompts / inputs.** Text, keywords, or selections you enter to generate a
-  story. These are sent to our AI service provider to produce story content and are
-  not used to identify you.
+  story.
+
+- **Photos.** If you choose to add a photo of your child, the image is sent to the
+  Google Gemini API to generate a stylised, illustrated storybook character. The
+  generated illustration is a drawn character, not a photograph, and the child's
+  actual face does not appear in the finished story. We do not store the photo on our
+  own servers, and we do not use it to identify anyone, build profiles, train models,
+  or for advertising. The photo is transmitted over an encrypted (HTTPS/TLS)
+  connection and is processed only for the purpose of creating your story. Google's
+  handling of this data is governed by the Google Privacy Policy and the Gemini API
+  Terms of Service. Providing a photo is optional and is initiated only by an explicit
+  action by the user.
 
 ### Information collected automatically
 
@@ -48,9 +54,9 @@ By using StoryKids, you agree to the practices described in this policy.
 ### Information we do NOT collect
 
 We do not collect a user's name, email address, gender, phone number, precise
-location, photos, contacts, or any other personally identifiable information. We do
-not require an account to use StoryKids. We do not knowingly collect personal
-information from children.
+location, or contacts. We do not require an account to use StoryKids, and we do not
+operate our own user database. Apart from the photo processing described above, we do
+not collect personally identifiable information from children.
 
 ## How We Use Information
 
@@ -69,20 +75,25 @@ StoryKids is designed for children. We do not knowingly collect, use, or disclos
 personal information from children in a manner that would require verifiable
 parental consent under COPPA.
 
+Photo upload is optional, is initiated only by a deliberate action of a parent or
+guardian, and results in a drawn illustration rather than a reproduction of the
+child's photograph. Photos are not stored on our servers and are not used for
+advertising, profiling, or model training.
+
 The app does not include behaviorally targeted advertising, social features, or
-user-to-user communication. If you are a parent or guardian and believe your child
-has provided us with personal information, please contact us at iamyhs@gmail.com and
-we will delete it promptly.
+user-to-user communication. We do not operate servers that store user content, so
+photos and stories remain on your device and can be removed at any time by deleting
+them in the app or uninstalling StoryKids. 
+
 
 ## Third-Party Services
-
-<!-- List ONLY the SDKs and APIs your app actually uses. Remove the rest. -->
 
 The app uses the following third-party services, which may process limited data
 under their own privacy policies:
 
 | Service | Purpose | Privacy Policy |
 | --- | --- | --- |
+| Google Gemini API | Generating story text and illustrated characters | https://policies.google.com/privacy |
 | Google Play Services | App distribution and core platform functionality | https://policies.google.com/privacy |
 
 We do not integrate advertising SDKs or analytics SDKs that track users across apps
@@ -92,17 +103,21 @@ or websites.
 
 We do not share information with third parties except:
 
+- with Google, when you choose to generate a story from a photo, as described in
+  "Information We Collect" above;
 - with the service providers listed above, strictly to operate the app;
 - when required by law, legal process, or a valid governmental request.
 
+
 ## Data Retention and Deletion
 
-We do not maintain user accounts or a user database. Story content created in the app
-is stored locally on your device and is removed when you delete the story or
-uninstall the app.
+We do not maintain user accounts, servers, or a user database. Photos you provide are
+transmitted for processing only and are not retained by us. Stories and generated
+illustrations are stored locally on your device, and are removed when you delete them
+in the app or uninstall StoryKids.
 
-To request deletion of any data you believe we hold, email iamyhs@gmail.com. We will
-respond within 30 days.
+Because we do not hold user data, there is nothing for us to delete on your behalf.
+
 
 ## Security
 
@@ -115,8 +130,7 @@ and we cannot guarantee absolute security.
 
 Depending on your jurisdiction (including GDPR in the EEA/UK and the Australian
 Privacy Act), you may have the right to access, correct, or delete information about
-you, or to lodge a complaint with a supervisory authority. Contact us at
-iamyhs@gmail.com to exercise these rights.
+you, or to lodge a complaint with a supervisory authority. 
 
 ## Changes to This Privacy Policy
 
